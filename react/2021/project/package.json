@@ -5,7 +5,7 @@
   "main": "index.js",
   "scripts": {
     "bundle": "cross-env NODE_ENV=production webpack",
-    "dev": "webpack serve"
+    "dev": "node init && webpack serve"
   },
   "keywords": [],
   "author": "Lucas Santos <hello@lsantos.dev> (https://lsantos.dev/)",

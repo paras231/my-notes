@@ -78,7 +78,6 @@ $RECYCLE.BIN/
 .nfs*
 
 ### VisualStudioCode
-.vscode/*
 !.vscode/settings.json
 !.vscode/tasks.json
 !.vscode/launch.json
@@ -471,7 +470,6 @@ MigrationBackup/
 FodyWeavers.xsd
 
 # VS Code files for those working on multiple tools
-.vscode/*
 !.vscode/settings.json
 !.vscode/tasks.json
 !.vscode/launch.json
@@ -591,3 +589,7 @@ fabric.properties
 # Android studio 3.1+ serialized cache file
 .idea/caches/build_file_checksums.ser
 
+branch_structure.json
+temp_auto_push.bat
+temp_interactive_push.bat
+config.bat
